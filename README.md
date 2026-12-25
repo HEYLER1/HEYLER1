@@ -2,7 +2,7 @@
 
 ### Ingeniería de Software · IA · Automatización
 
-Desarrollo de soluciones de software con enfoque en inteligencia artificial y automatización de procesos.
+Desarrollo soluciones de software con enfoque en inteligencia artificial y automatización de procesos.
 
 **Ubicación:** Puno, Perú
 
