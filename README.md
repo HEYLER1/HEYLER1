@@ -1,7 +1,9 @@
-# ¡Hola! Soy Jayler Mamani Machaca 👋
+# Jayler Mamani Machaca
 
-## Software Engineering · AI · Automation
+### Ingeniería de Software · IA · Automatización
 
-Ideas → Code → Impact · 📍 Puno, Perú
+Desarrollo de soluciones de software con enfoque en inteligencia artificial y automatización de procesos.
 
-Explora mis [repositorios](https://github.com/HEYLER1?tab=repositories)
+**Ubicación:** Puno, Perú
+
+Explora mis [repositorios](https://github.com/HEYLER1?tab=repositories).
